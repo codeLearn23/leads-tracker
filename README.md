@@ -1,16 +1,37 @@
-# Chrome extension project: Leads Tracker
+# Chrome extension: Leads Tracker
 
-## Project overview
+## Overview
 
-The Chrome Extension project is a guided module within the [Fullstack](https://scrimba.com/courses) course at Scrimba. [Per Borgen](https://github.com/perborgen) teaches the material in more than 50 short videos, across more than 3 hours of content. Each video presents a core concept relating to JavaScript, and most videos offer a challenge for the learner to work on and solve.
+This is a Chrome browser extension that helps a user add leads to a list. Leads are websites that the user wants to save, such as for a job search, or for marketing purposes.
 
-> What you do: You make a Chrome extension that helps a user add leads to a list. Leads are websites that the user wants to save, such as for a job search, or for marketing purposes. A key idea in this project is that we want the user to be able to access their leads even after the browser is reloaded.
+## Try out the extension
 
-> How you do it: You will first write a small app that holds an input field and three buttons, and you will make the buttons responsive. You will design the app so you can save text input. You will render the input value so it is visible to the user. Then you will download your code to your local machine. Finally you will add the code to Chrome as a browser extension.
+> Clone the repository to your local machine.
 
-> Main principle: build first, then improve
+> Install the dependencies and run the project:
 
-## Concepts covered
+```
+npm install
+npm start
+```
+
+Visit https://vitejs.dev/ for useful information on Vite
+
+> In Chrome, open `chrome://extensions`
+
+> Enable developer mode (toggle control).
+
+> Select 'load unpacked'. Load the clone from your local machine.
+
+> In Chrome, toggle the extensions tab. Select and test the extension.
+
+## Build the extension yourself
+
+Build out the extension by following the lessons within the [Chrome Extension](https://scrimba.com/fullstack-path-c0fullstack/~07r) project, a tutorial in the [Fullstack](https://scrimba.com/courses) course at Scrimba. [Per Borgen](https://github.com/perborgen) teaches more than 50 short videos, across more than 3 hours of content. Each video presents a core JavaScript concept or skill. Most videos offer a challenge for the learner to work on and solve. Throughout the tutorial, the material stays relevant to the goal of building the Chrome extension.
+
+> Main learning principle: build first, then improve
+
+## Concepts and skills include:
 
 - using const or let
 - using the addEventListener() method
@@ -21,18 +42,7 @@ The Chrome Extension project is a guided module within the [Fullstack](https://s
 - `localStorage` as a solution for saving data
 - intro to JSON object, `.stringify()`, `.parse()`
 
-## Using this repository
-
-Install the dependencies and run the project:
-
-```
-npm install
-npm start
-```
-
-More information at https://vitejs.dev/ on configuring Vite.
-
-## Attribution
+## Attribution / Acknowledgments
 
 - This repository is my response to a course project located at Scrimba.
 - Per Borgen is the author of the course project.
